@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title><%= title %></title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <%- include('partials/navbar') %>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Welcome to MyApp</h1>
+      <p>We build fast, reliable, and beautiful web experiences. Explore our services or get in touch with us today.</p>
+      <a href="/services" class="btn">See Our Services</a>
+    </section>
+
+    <section class="features">
+      <div class="card">
+        <h3>Fast</h3>
+        <p>Optimized for speed so your users never have to wait.</p>
+      </div>
+      <div class="card">
+        <h3>Secure</h3>
+        <p>Built with security best-practices from day one.</p>
+      </div>
+      <div class="card">
+        <h3>Reliable</h3>
+        <p>99.9 % uptime so your business stays online.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 MyApp. All rights reserved.</p>
+  </footer>
+</body>
+</html>
